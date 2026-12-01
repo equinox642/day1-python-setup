@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2026-12-01T06:45:20.704448+00:00",
+  "requested": 5,
+  "downloaded": 5,
+  "failed": 0,
+  "results": [
+    {
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "status": "saved",
+      "file": "post_1.json"
+    },
+    {
+      "url": "https://jsonplaceholder.typicode.com/posts/2",
+      "status": "saved",
+      "file": "post_2.json"
+    },
+    {
+      "url": "https://jsonplaceholder.typicode.com/posts/3",
+      "status": "saved",
+      "file": "post_3.json"
+    },
+    {
+      "url": "https://jsonplaceholder.typicode.com/posts/4",
+      "status": "saved",
+      "file": "post_4.json"
+    },
+    {
+      "url": "https://jsonplaceholder.typicode.com/posts/5",
+      "status": "saved",
+      "file": "post_5.json"
+    }
+  ]
+}

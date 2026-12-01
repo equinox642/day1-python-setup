@@ -8,6 +8,7 @@ This repository contains the Python internship tasks, organized by day and task.
 - `Internship/Day1/Task2_Data_Filtering/` — CSV/JSON filtering script, sample data, and generated audit output
 - `Internship/Day2/Task1_Library_Management/` — OOP library inventory example
 - `Internship/Day2/Task2_Flask_API/` — Flask REST API with GET and POST routes
+- `Internship/Day3/Task1_Asyncio_Downloaders/` — concurrent async JSON API downloader
 
 ## Run a task
 
