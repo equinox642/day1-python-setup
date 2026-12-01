@@ -7,6 +7,7 @@ This repository contains the Python internship tasks, organized by day and task.
 - `Internship/Day1/Task1_Python_Env/` — Python starter script and requirements file
 - `Internship/Day1/Task2_Data_Filtering/` — CSV/JSON filtering script, sample data, and generated audit output
 - `Internship/Day2/Task1_Library_Management/` — OOP library inventory example
+- `Internship/Day2/Task2_Flask_API/` — Flask REST API with GET and POST routes
 
 ## Run a task
 
@@ -17,5 +18,7 @@ py Internship\Day1\Task1_Python_Env\main.py
 py Internship\Day1\Task2_Data_Filtering\data_audit.py
 py Internship\Day2\Task1_Library_Management\library_management.py
 ```
+
+For the Flask API, install its requirements and run it with the commands in `Internship/Day2/Task2_Flask_API/README.md`.
 
 The Day 1 Task 2 script reads its sample files from its own folder and writes results to that task's `output` folder.
