@@ -35,3 +35,11 @@ It normalizes the records, calculates totals for JSON item lists, keeps orders w
 ```powershell
 python data_audit.py path\to\file.csv path\to\file.json
 ```
+
+## Day 2 Task 1: OOP Library Management System
+
+`library_management.py` demonstrates an abstract `LibraryItem` base class, `Book` and `Magazine` subclasses, and a `Library` inventory manager with check-out and check-in behavior. Run the example with:
+
+```powershell
+py library_management.py
+```
