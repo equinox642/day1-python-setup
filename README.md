@@ -21,3 +21,17 @@ If PowerShell blocks activation, use the environment's Python directly:
 ## Dependencies
 
 `requirements.txt` is ready for third-party packages. This starter currently uses only Python's standard library, so there are no packages to install.
+
+## Day 1 Task 2: Data Structure Filtering
+
+The sample files in `data/` contain CSV orders and JSON orders with nested customer and item data. Run the audit script from PowerShell:
+
+```powershell
+python data_audit.py
+```
+
+It normalizes the records, calculates totals for JSON item lists, keeps orders with `completed` status, and writes `output/filtered_records.json` and `output/audit_summary.json`. You can also provide your own CSV/JSON files:
+
+```powershell
+python data_audit.py path\to\file.csv path\to\file.json
+```
