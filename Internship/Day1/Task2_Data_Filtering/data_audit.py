@@ -67,7 +67,7 @@ def main() -> None:
                 if not record["order_id"] or not record["customer_name"]:
                     raise ValueError("missing order ID or customer name")
                 transformed.append(record)
-            except (TypeError, ValueError):
+            except (AttributeError, TypeError, ValueError):
                 rejected += 1
 
     filtered = [record for record in transformed if record["status"] == "completed"]

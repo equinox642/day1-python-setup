@@ -4,3 +4,7 @@ __pycache__/
 .env
 .vscode/
 *.db
+.coverage
+htmlcov/
+.pytest_cache/
+Internship/Day4/Task1_Pytest_Suites/test_temp/
