@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-06T06:30:07.467602+00:00",
+  "input_files": [
+    "C:\\Users\\Tahur Shaikh\\day1-python-setup\\Internship\\Day5\\Task2_Data_Filtering\\data\\orders.csv",
+    "C:\\Users\\Tahur Shaikh\\day1-python-setup\\Internship\\Day5\\Task2_Data_Filtering\\data\\orders.json"
+  ],
+  "records_read": 5,
+  "records_transformed": 5,
+  "records_rejected_as_invalid": 0,
+  "records_kept_completed": 3,
+  "records_filtered_out_by_status": 2,
+  "kept_by_source": {
+    "csv": 2,
+    "json": 1
+  }
+}

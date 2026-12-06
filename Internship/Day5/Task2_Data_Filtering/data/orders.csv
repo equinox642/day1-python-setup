@@ -1,0 +1,4 @@
+order_id,customer_name,status,total
+CSV-101,Amina Khan,completed,35.50
+CSV-102,Sam Lee,cancelled,18.00
+CSV-103,Noah Patel,completed,62.25

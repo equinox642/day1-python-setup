@@ -1,0 +1,23 @@
+[
+  {
+    "order_id": "CSV-101",
+    "customer_name": "Amina Khan",
+    "status": "completed",
+    "total": 35.5,
+    "source": "csv"
+  },
+  {
+    "order_id": "CSV-103",
+    "customer_name": "Noah Patel",
+    "status": "completed",
+    "total": 62.25,
+    "source": "csv"
+  },
+  {
+    "order_id": "JSON-201",
+    "customer_name": "Maya Chen",
+    "status": "completed",
+    "total": 16.0,
+    "source": "json"
+  }
+]
