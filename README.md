@@ -14,6 +14,7 @@ This repository contains the Python internship tasks, organized by day and task.
 - `Internship/Day4/Task2_Pandas_EDA/` — Pandas data cleaning and grouped exploratory summaries
 - `Internship/Day5/Task1_Python_Env/` — Python version and virtual environment starter
 - `Internship/Day5/Task2_Data_Filtering/` — CSV/JSON filtering with audit output
+- `Internship/Day6/Task1_OOP_Library_Management/` — validated library inventory and edge-case tests
 
 ## Run a task
 
