@@ -1,0 +1,10 @@
+{
+  "api_urls": [
+    "https://openlibrary.org/search.json?q=the+hobbit&limit=5",
+    "https://openlibrary.org/search.json?q=pride+and+prejudice&limit=5",
+    "https://openlibrary.org/search.json?q=frankenstein&limit=5"
+  ],
+  "concurrency": 3,
+  "timeout_seconds": 20,
+  "output_directory": "downloads"
+}

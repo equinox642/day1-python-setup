@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-12-06T08:58:33.619807+00:00",
+  "requested": 3,
+  "downloaded": 3,
+  "failed": 0,
+  "results": [
+    {
+      "url": "https://openlibrary.org/search.json?q=the+hobbit&limit=5",
+      "status": "saved",
+      "file": "book_resource_001.json"
+    },
+    {
+      "url": "https://openlibrary.org/search.json?q=pride+and+prejudice&limit=5",
+      "status": "saved",
+      "file": "book_resource_002.json"
+    },
+    {
+      "url": "https://openlibrary.org/search.json?q=frankenstein&limit=5",
+      "status": "saved",
+      "file": "book_resource_003.json"
+    }
+  ]
+}
