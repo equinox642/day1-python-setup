@@ -11,6 +11,7 @@ This repository contains the Python internship tasks, organized by day and task.
 - `Internship/Day3/Task1_Asyncio_Downloaders/` — concurrent async JSON API downloader
 - `Internship/Day3/Task2_SQLAlchemy_ORM/` — SQLAlchemy models, relationships, and Alembic migrations
 - `Internship/Day4/Task1_Pytest_Suites/` — pytest edge-case suite and coverage reports
+- `Internship/Day4/Task2_Pandas_EDA/` — Pandas data cleaning and grouped exploratory summaries
 
 ## Run a task
 

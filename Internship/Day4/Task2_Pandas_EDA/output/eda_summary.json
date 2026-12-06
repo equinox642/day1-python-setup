@@ -1,0 +1,29 @@
+{
+  "input_file": "C:\\Users\\Tahur Shaikh\\day1-python-setup\\Internship\\Day4\\Task2_Pandas_EDA\\data\\messy_sales.csv",
+  "data_quality": {
+    "input_rows": 13,
+    "duplicate_rows_removed": 1,
+    "rows_dropped_for_missing_order_id_or_invalid_date": 3,
+    "clean_rows": 9,
+    "null_values_filled": {
+      "region": 2,
+      "product": 0,
+      "category": 1,
+      "quantity": 1,
+      "unit_price": 2,
+      "customer_rating": 2
+    },
+    "null_values_remaining": 0
+  },
+  "overall_indicators": {
+    "total_revenue": 1394.49,
+    "average_order_value": 154.94,
+    "total_units_sold": 22,
+    "average_customer_rating": 4.17
+  },
+  "group_counts": {
+    "region": 5,
+    "category": 5,
+    "month": 2
+  }
+}

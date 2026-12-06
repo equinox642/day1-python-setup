@@ -1,0 +1,6 @@
+region,orders,units_sold,total_revenue,average_order_value,average_rating
+North,2,4,976.49,488.24,4.5
+South,2,4,302.5,151.25,4.25
+Unknown,2,7,53.5,26.75,4.0
+East,2,6,44.0,22.0,4.0
+West,1,1,18.0,18.0,4.0

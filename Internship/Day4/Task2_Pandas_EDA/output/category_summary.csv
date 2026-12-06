@@ -1,0 +1,6 @@
+category,orders,units_sold,total_revenue,average_order_value,average_rating
+Electronics,3,5,994.49,331.5,4.33
+Furniture,2,4,336.0,168.0,4.0
+Kitchen,1,2,36.0,36.0,3.0
+Stationery,2,7,20.0,10.0,4.75
+Unknown,1,4,8.0,8.0,4.0
