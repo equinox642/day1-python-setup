@@ -1,0 +1,7 @@
+[run]
+source = settings, models, services
+branch = True
+
+[report]
+show_missing = True
+fail_under = 85
