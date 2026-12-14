@@ -1,0 +1,62 @@
+[
+  {
+    "appointment_id": "APT-100",
+    "patient_name": "Maya Patel",
+    "patient_age": 34,
+    "doctor_name": "Dr. Rao",
+    "department": "Cardiology",
+    "appointment_date": "2026-09-01",
+    "status": "scheduled",
+    "duration_minutes": 30
+  },
+  {
+    "appointment_id": "APT-101",
+    "patient_name": "Arjun Shah",
+    "patient_age": 52,
+    "doctor_name": "Dr. Mehta",
+    "department": "Orthopedics",
+    "appointment_date": "2026-09-02",
+    "status": "confirmed",
+    "duration_minutes": 45
+  },
+  {
+    "appointment_id": "APT-106",
+    "patient_name": "Sara Ali",
+    "patient_age": null,
+    "doctor_name": "Dr. Das",
+    "department": "Pediatrics",
+    "appointment_date": "2026-09-06",
+    "status": "completed",
+    "duration_minutes": 25
+  },
+  {
+    "appointment_id": "APT-107",
+    "patient_name": "No Age",
+    "patient_age": 0,
+    "doctor_name": "Dr. Rao",
+    "department": "Cardiology",
+    "appointment_date": "2026-09-07",
+    "status": "scheduled",
+    "duration_minutes": 15
+  },
+  {
+    "appointment_id": "APT-200",
+    "patient_name": "Noor Ahmed",
+    "patient_age": 29,
+    "doctor_name": "Dr. Sen",
+    "department": "Ent",
+    "appointment_date": "2026-09-08",
+    "status": "scheduled",
+    "duration_minutes": 30
+  },
+  {
+    "appointment_id": "APT-202",
+    "patient_name": "Lee Chen",
+    "patient_age": null,
+    "doctor_name": "Dr. Roy",
+    "department": "Oncology",
+    "appointment_date": "2026-09-10",
+    "status": "completed",
+    "duration_minutes": 60
+  }
+]

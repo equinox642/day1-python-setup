@@ -1,0 +1,7 @@
+appointment_id,patient_name,patient_age,doctor_name,department,appointment_date,status,duration_minutes
+APT-100,Maya Patel,34,Dr. Rao,Cardiology,2026-09-01,scheduled,30
+APT-101,Arjun Shah,52,Dr. Mehta,Orthopedics,2026-09-02,confirmed,45
+APT-106,Sara Ali,,Dr. Das,Pediatrics,2026-09-06,completed,25
+APT-107,No Age,0,Dr. Rao,Cardiology,2026-09-07,scheduled,15
+APT-200,Noor Ahmed,29,Dr. Sen,Ent,2026-09-08,scheduled,30
+APT-202,Lee Chen,,Dr. Roy,Oncology,2026-09-10,completed,60

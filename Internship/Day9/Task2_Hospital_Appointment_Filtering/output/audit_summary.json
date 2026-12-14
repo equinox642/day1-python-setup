@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "appointments.json": 9,
+    "appointments.csv": 8
+  },
+  "input_records": 17,
+  "kept_records": 6,
+  "rejected_records": 11,
+  "rejections_by_reason": {
+    "appointment_date has an unsupported or invalid format.": 1,
+    "appointment_date must be a date string.": 1,
+    "appointment_id cannot be empty.": 1,
+    "duplicate_appointment_id": 1,
+    "duration_minutes must be between 1 and 480.": 1,
+    "patient, provider, and schedule must be objects.": 1,
+    "patient_age must be an integer.": 1,
+    "patient_age must be between 0 and 120.": 1,
+    "patient_name cannot be empty.": 1,
+    "status_excluded": 2
+  },
+  "filtered_by_status": {
+    "completed": 2,
+    "confirmed": 1,
+    "scheduled": 3
+  },
+  "appointments_by_department": {
+    "Cardiology": 2,
+    "Ent": 1,
+    "Oncology": 1,
+    "Orthopedics": 1,
+    "Pediatrics": 1
+  },
+  "runtime_seconds": 0.01623
+}

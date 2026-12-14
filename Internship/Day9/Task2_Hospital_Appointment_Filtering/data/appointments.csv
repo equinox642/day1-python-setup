@@ -1,0 +1,9 @@
+appointment_id,patient_name,patient_age,doctor_name,department,appointment_date,status,duration_minutes
+APT-200, Noor Ahmed ,29,Dr. Sen, ENT,2026-09-08,scheduled,30
+APT-201,Cancelled Row,44,Dr. Rao,Cardiology,2026-09-09,no_show,20
+APT-202,Lee Chen,,Dr. Roy,Oncology,09/10/2026,completed,60
+APT-203,Long Visit,60,Dr. Das,Neurology,2026-09-11,confirmed,600
+APT-106,Duplicate Across Sources,,Dr. Das,Pediatrics,2026-09-06,completed,25
+APT-204,Wrong Age,abc,Dr. Iyer,Neurology,2026-09-12,scheduled,30
+ ,Missing ID,30,Dr. Sen,ENT,2026-09-13,scheduled,30
+APT-205,Date Missing,32,Dr. Khan,Dermatology,,scheduled,30

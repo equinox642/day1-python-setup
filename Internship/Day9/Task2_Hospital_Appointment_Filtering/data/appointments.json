@@ -1,0 +1,13 @@
+{
+  "appointments": [
+    {"appointment_id":"APT-100","patient":{"name":"Maya Patel","age":34},"provider":{"name":"Dr. Rao","department":"cardiology"},"schedule":{"date":"2026-09-01T09:30:00","duration_minutes":30},"status":"Scheduled"},
+    {"appointment_id":"APT-101","patient":{"name":"Arjun Shah","age":52},"provider":{"name":"Dr. Mehta","department":"orthopedics"},"schedule":{"date":"09/02/2026","duration_minutes":"45"},"status":"CONFIRMED"},
+    {"appointment_id":"APT-102","patient":{"name":"Cancelled Patient","age":41},"provider":{"name":"Dr. Rao","department":"cardiology"},"schedule":{"date":"2026-09-03","duration_minutes":30},"status":"cancelled"},
+    {"appointment_id":"APT-103","patient":{"name":"Out of Range","age":150},"provider":{"name":"Dr. Iyer","department":"neurology"},"schedule":{"date":"2026-09-03","duration_minutes":30},"status":"scheduled"},
+    {"appointment_id":"APT-104","patient":{"name":"Bad Date","age":28},"provider":{"name":"Dr. Iyer","department":"neurology"},"schedule":{"date":"not-a-date","duration_minutes":30},"status":"confirmed"},
+    {"appointment_id":"APT-105","patient":{"name":"   ","age":null},"provider":{"name":"Dr. Khan","department":"dermatology"},"schedule":{"date":"2026-09-05","duration_minutes":20},"status":"scheduled"},
+    {"appointment_id":"APT-106","patient":{"name":"Sara Ali","age":null},"provider":{"name":"Dr. Das","department":"pediatrics"},"schedule":{"date":"2026/09/06","duration_minutes":25},"status":"completed"},
+    {"appointment_id":"APT-107","patient":{"name":"No Age","age":0},"provider":{"name":"Dr. Rao","department":"cardiology"},"schedule":{"date":"2026-09-07","duration_minutes":15},"status":"scheduled"},
+    {"appointment_id":"APT-108","patient":{"name":"Malformed Provider","age":38},"provider":null,"schedule":{"date":"2026-09-08","duration_minutes":30},"status":"scheduled"}
+  ]
+}

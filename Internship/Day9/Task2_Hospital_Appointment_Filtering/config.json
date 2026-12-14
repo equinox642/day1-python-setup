@@ -1,0 +1,5 @@
+{
+  "json_file": "data/appointments.json",
+  "csv_file": "data/appointments.csv",
+  "output_dir": "output"
+}
