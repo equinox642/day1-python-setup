@@ -1,0 +1,11 @@
+{
+  "input_rows": 13,
+  "output_rows": 10,
+  "rows_removed_for_missing_or_duplicate_loan_id": 2,
+  "rows_removed_for_invalid_checkout_date": 1,
+  "blank_loan_ids_removed": 1,
+  "duplicate_loan_ids_removed": 1,
+  "missing_member_ids_filled": 1,
+  "missing_titles_filled": 1,
+  "missing_categories_filled": 1
+}

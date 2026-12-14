@@ -1,0 +1,6 @@
+category,loans,unique_members,returned_rate,avg_days_late,total_fines
+Fiction,4,3,0.5,0.0,0.0
+History,1,1,1.0,1.0,0.5
+Science Fiction,1,1,1.0,3.0,1.5
+Technology,3,3,0.6666666666666666,1.6666666666666667,2.5
+Unknown,1,1,1.0,0.0,0.0

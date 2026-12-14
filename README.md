@@ -19,6 +19,7 @@ This repository contains the Python internship tasks, organized by day and task.
 - `Internship/Day7/Task1_Async_Library_Downloader/` — configurable concurrent async book API downloader
 - `Internship/Day7/Task2_SQLAlchemy_Library_ORM/` — configurable SQLAlchemy library ORM, Alembic migration, and edge-case tests
 - `Internship/Day8/Task1_Pytest_Library_System/` — OOP library, pytest coverage, JSON settings, and GitHub Actions checks
+- `Internship/Day8/Task2_Pandas_Library_EDA/` — messy library loans EDA, cleaned outputs, grouped summaries, tests, and GitHub Actions checks
 
 ## Run a task
 

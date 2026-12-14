@@ -1,0 +1,14 @@
+loan_id,member_id,title,category,checkout_date,return_date,days_late,fine_amount
+L001,M-01,The Hobbit,Fiction,2026-01-03,2026-01-10,0,0
+L002,M-02,Dune, science fiction ,01/04/2026,2026-01-20,3,1.50
+L003,,Clean Code,Technology,2026-01-05,,bad,not-a-number
+L004,M-04,The Little Prince,,2026/01/06,2026-01-12,-2,-4
+L005,M-05,Data Science 101,Technology,2026-02-01,2026-02-09,1,0.50
+L006,M-01,The Hobbit,Fiction,2026-02-04,2026-02-12,0,0
+L007,M-07,The Odyssey,CLASSICS,not-a-date,2026-02-13,2,1.00
+L008,M-08,Invisible Cities,Fiction,2026-02-15,,0,0
+L009,M-09,Machine Learning,Technology,2026-03-01,2026-03-12,4,2.00
+L010,M-10,Small Worlds,Fiction,2026-03-03,,0,0
+L010,M-10,Duplicate Loan,Fiction,2026-03-03,,0,0
+  ,M-11,Missing ID Book,History,2026-03-05,,0,0
+L012,M-12,,History,2026-03-07,2026-03-14,1,0.50
